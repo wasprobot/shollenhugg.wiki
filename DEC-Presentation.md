@@ -9,3 +9,5 @@
   * Impossible to design a traditional AI, like IBM DeepBlue chess player
 
 * General purpose AI?
+
+* Should we be worried?
