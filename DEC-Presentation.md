@@ -3,7 +3,11 @@
   * Traditional AI vs ML
 * `scikit-learn` and TensorFlow
 * Neural Networks
-  * What are they? Are they really modeled after the human brain? [No]
+  * What are they? Are they really modeled after the human brain?
+
+  * Perceptron - the basic unit
+  * Equivalent to a NAND gate, hence universal for computation
+  * How to pick the hidden layers in a NN?
 * Our problem
   * The solution [Code]
 * Google DeepMind:
